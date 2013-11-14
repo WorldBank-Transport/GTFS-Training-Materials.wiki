@@ -1,6 +1,6 @@
 Welcome to the GTFS-Training-Materials wiki!
 
-We are currently using this site as a staging ground for sharing unofficial draft training materials we develop through our GTFS programs. Feedback, contributions, and edits to this wiki are welcome!
+This is a staging ground for building a repository of links to unofficial, multi-lingual GTFS training materials that are free for anyone to use. Feedback, contributions, and edits to this wiki are welcome!
 
 *Unofficial Translations of GTFS Standard Reference Materials*
 * // source: https://developers.google.com/transit/gtfs/reference
@@ -21,5 +21,4 @@ We are currently using this site as a staging ground for sharing unofficial draf
 
 *GTFS County-Specific Issues*
 * China: https://drive.google.com/file/d/0B5Ot4FPs1rW6S09rMUE3VlpIcTQ/edit?usp=sharing
-
 
