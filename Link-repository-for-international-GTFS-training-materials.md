@@ -1,26 +1,25 @@
 Welcome to the GTFS-Training-Materials wiki!
 
-We are currently using this site as a staging ground for sharing unofficial draft training materials we develop through our GTFS programs. Feedback welcome!
+We are currently using this site as a staging ground for sharing unofficial draft training materials we develop through our GTFS programs. Feedback, contributions, and edits to this wiki are welcome!
 
 *Unofficial Translations of GTFS Standard Reference Materials*
 * // source: https://developers.google.com/transit/gtfs/reference
-* Chinese: https://drive.google.com/folderview?id=0B5Ot4FPs1rW6dXk5TzZQYW01dFE&usp=sharing
-* Vietnamese: https://drive.google.com/folderview?id=0B5Ot4FPs1rW6eW4zS29zNHRrNnc&usp=sharing
+* Chinese: https://drive.google.com/file/d/0B5Ot4FPs1rW6WW9rdkxtQVlJQ2s/edit?usp=sharing
+* Vietnamese: https://drive.google.com/file/d/0B5Ot4FPs1rW6MVNqNzdhcnhrUjA/edit?usp=sharing
 
 *GTFS Examples*
-* Chinese: https://drive.google.com/folderview?id=0B5Ot4FPs1rW6dXk5TzZQYW01dFE&usp=sharing
-* English: https://drive.google.com/folderview?id=0B5Ot4FPs1rW6R3hVZTM2dEJkVDQ&usp=sharing
+* Chinese: https://drive.google.com/file/d/0B5Ot4FPs1rW6SWRYOXB3Q1ZKZkU/edit?usp=sharing
+* English: https://drive.google.com/file/d/0B5Ot4FPs1rW6VTNIWFRuRWh0Z0U/edit?usp=sharing
 
 *GTFS Validation Guidance*
 * // source: https://code.google.com/p/googletransitdatafeed 
-* Chinese: https://drive.google.com/folderview?id=0B5Ot4FPs1rW6dXk5TzZQYW01dFE&usp=sharing
+* Chinese: https://drive.google.com/file/d/0B5Ot4FPs1rW6MXlhaEZHNnZvZkU/edit?usp=sharing
 
-*GTFS Resources*
-* Chinese: https://drive.google.com/folderview?id=0B5Ot4FPs1rW6dXk5TzZQYW01dFE&usp=sharing
-* English: https://drive.google.com/folderview?id=0B5Ot4FPs1rW6R3hVZTM2dEJkVDQ&usp=sharing
+*GTFS On-Line Resources*
+* Chinese: https://drive.google.com/file/d/0B5Ot4FPs1rW6LTBWU1JmNnVVX28/edit?usp=sharing
+* English: https://drive.google.com/file/d/0B5Ot4FPs1rW6Z1VQY1JFaC1QSk0/edit?usp=sharing
 
 *GTFS County-Specific Issues*
-* China: https://drive.google.com/folderview?id=0B5Ot4FPs1rW6dXk5TzZQYW01dFE&usp=sharing
-
+* China: https://drive.google.com/file/d/0B5Ot4FPs1rW6S09rMUE3VlpIcTQ/edit?usp=sharing
 
 
