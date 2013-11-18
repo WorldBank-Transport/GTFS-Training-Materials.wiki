@@ -30,17 +30,17 @@ This is a staging ground for building a repository of links to unofficial, multi
 
 **Open Source Applications that Support GTFS**
 * //Note: Many of these starter-list links are works-in-progress
-* TransitWand: Mobile application for collecting GTFS data in the field
+* *TransitWand*: Mobile application for collecting GTFS data in the field
 https://github.com/conveyal/transit-wand
-* GTFS Editor: Web-based visually-based application for creating / editing a GTFS feed
+* *GTFS Editor*: Web-based visually-based application for creating / editing a GTFS feed
 https://github.com/conveyal/gtfs-editor
-* Open Trip Planner: Web-based multi-modal trip planning tool
+* *Open Trip Planner*: Web-based multi-modal trip planning tool
 https://github.com/openplans/OpenTripPlanner
-* Open Trip Planner Analyst: Web-based platform for using GTFS data to analyze transit service data
+* *Open Trip Planner Analyst*: Web-based platform for using GTFS data to analyze transit service data
 https://github.com/openplans/opentripplanner-analyst
-* GTFS RT Admin Tool: Web-based platform for tracking transit service delays
+* *GTFS RT Admin Tool*: Web-based platform for tracking transit service delays
 https://github.com/conveyal/gtfs-rt-admin
-* Sakay: Web and SMS platform for trip planning that supports informal transit routes
+* *Sakay*: Web and SMS platform for trip planning that supports informal transit routes
 https://github.com/thatsmydoing/sakay-gateway
 https://github.com/ahelpingchip/sakayph
 
