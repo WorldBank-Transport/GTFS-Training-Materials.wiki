@@ -29,7 +29,7 @@ This is a staging ground for building a repository of links to unofficial, multi
 * China: https://drive.google.com/file/d/0B5Ot4FPs1rW6S09rMUE3VlpIcTQ/edit?usp=sharing
 
 **Open Source Applications that Support GTFS**
-* //Note: Many of these starter-list links are a work-in-progress, and as the list grows, may need to be categorized
+* //Note: Many of these starter-list links are works-in-progress
 * TransitWand: Mobile application for collecting GTFS data in the field
 https://github.com/conveyal/transit-wand
 * GTFS Editor: Web-based visually-based application for creating / editing a GTFS feed
