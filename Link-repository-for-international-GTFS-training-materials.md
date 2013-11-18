@@ -5,7 +5,7 @@ This is a staging ground for building a repository of links to unofficial, multi
 **GTFS Data Management**
 
 *Unofficial Translations of GTFS Standard Reference Materials*
-* // source: https://developers.google.com/transit/gtfs/reference
+* // Source: https://developers.google.com/transit/gtfs/reference
 * Chinese: https://drive.google.com/file/d/0B5Ot4FPs1rW6WW9rdkxtQVlJQ2s/edit?usp=sharing
 * Vietnamese: https://drive.google.com/file/d/0B5Ot4FPs1rW6MVNqNzdhcnhrUjA/edit?usp=sharing
 
@@ -14,7 +14,7 @@ This is a staging ground for building a repository of links to unofficial, multi
 * English: https://drive.google.com/file/d/0B5Ot4FPs1rW6VTNIWFRuRWh0Z0U/edit?usp=sharing
 
 *GTFS Validation Guidance*
-* // source: https://code.google.com/p/googletransitdatafeed 
+* // Source: https://code.google.com/p/googletransitdatafeed 
 * Chinese: https://drive.google.com/file/d/0B5Ot4FPs1rW6MXlhaEZHNnZvZkU/edit?usp=sharing
 
 *Pre-Processing GTFS Data Collected Using TransitWand*
