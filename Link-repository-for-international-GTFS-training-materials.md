@@ -28,6 +28,22 @@ This is a staging ground for building a repository of links to unofficial, multi
 *GTFS County-Specific Issues*
 * China: https://drive.google.com/file/d/0B5Ot4FPs1rW6S09rMUE3VlpIcTQ/edit?usp=sharing
 
+**Open Source Applications that Support GTFS**
+* //Note: Many of these starter-list links are a work-in-progress, and as the list grows, may need to be categorized
+* TransitWand: Mobile application for collecting GTFS data in the field
+https://github.com/conveyal/transit-wand
+* GTFS Editor: Web-based visually-based application for creating / editing a GTFS feed
+https://github.com/conveyal/gtfs-editor
+* Open Trip Planner: Web-based multi-modal trip planning tool
+https://github.com/openplans/OpenTripPlanner
+* Open Trip Planner Analyst: Web-based platform for using GTFS data to analyze transit service data
+https://github.com/openplans/opentripplanner-analyst
+* GTFS RT Admin Tool: Web-based platform for tracking transit service delays
+https://github.com/conveyal/gtfs-rt-admin
+* Sakay: Web and SMS platform for trip planning that supports informal transit routes
+https://github.com/thatsmydoing/sakay-gateway
+https://github.com/ahelpingchip/sakayph
+
 **Contributors**
 * Aaron Antrim, Trillium Solutions; aaron@trilliumtransit.com. Documents worked on: GTFS Examples
 * Li Qu, World Bank; lqu@worldbank.org. Documents worked on: Pre-Processing GTFS Data Collected Using TransitWand
