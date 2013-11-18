@@ -2,7 +2,7 @@ Welcome to the GTFS-Training-Materials wiki!
 
 This is a staging ground for building a repository of links to unofficial, multi-lingual GTFS training materials that are free for anyone to use. Feedback, contributions, and edits to this wiki are welcome!
 
-**GTFS Resources**
+**GTFS Data Management**
 
 *Unofficial Translations of GTFS Standard Reference Materials*
 * // source: https://developers.google.com/transit/gtfs/reference
@@ -17,6 +17,10 @@ This is a staging ground for building a repository of links to unofficial, multi
 * // source: https://code.google.com/p/googletransitdatafeed 
 * Chinese: https://drive.google.com/file/d/0B5Ot4FPs1rW6MXlhaEZHNnZvZkU/edit?usp=sharing
 
+*Pre-Processing GTFS Data Collected Using TransitWand*
+* // Referenced open source tool: https://github.com/conveyal/transit-wand
+* English: https://drive.google.com/file/d/0B5Ot4FPs1rW6NDh2OEEzUEVfYTA/edit?usp=sharing
+
 *GTFS On-Line Resources*
 * Chinese: https://drive.google.com/file/d/0B5Ot4FPs1rW6LTBWU1JmNnVVX28/edit?usp=sharing
 * English: https://drive.google.com/file/d/0B5Ot4FPs1rW6Z1VQY1JFaC1QSk0/edit?usp=sharing
@@ -26,3 +30,4 @@ This is a staging ground for building a repository of links to unofficial, multi
 
 **Contributors**
 * Aaron Antrim, Trillium Solutions; aaron@trilliumtransit.com. Documents worked on: GTFS Examples
+* Li Qu, World Bank; lqu@worldbank.org. Documents worked on: Pre-Processing GTFS Data Collected Using TransitWand
