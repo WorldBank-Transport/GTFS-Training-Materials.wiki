@@ -45,6 +45,6 @@ https://github.com/thatsmydoing/sakay-gateway
 https://github.com/ahelpingchip/sakayph
 
 **Contributors**
-* Aaron Antrim, Trillium Solutions; aaron@trilliumtransit.com. Documents worked on: GTFS Examples
+* Aaron Antrim, Trillium Solutions; aaron@trilliumtransit.com. Documents worked on: GTFS Examples, GTFS On-Line Resources, GTFS Validation Guidance
 * Li Qu, World Bank; lqu@worldbank.org. Documents worked on: Pre-Processing GTFS Data Collected Using TransitWand
 * Holly Krambeck, World Bank; hkrambeck@worldbank.org 
