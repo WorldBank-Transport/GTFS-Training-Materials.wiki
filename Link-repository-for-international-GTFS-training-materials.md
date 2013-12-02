@@ -11,7 +11,7 @@ This is a staging ground for building a repository of links to unofficial, multi
 
 *GTFS Examples*
 * Chinese: https://drive.google.com/file/d/0B5Ot4FPs1rW6SWRYOXB3Q1ZKZkU/edit?usp=sharing
-* English: https://drive.google.com/file/d/0B5Ot4FPs1rW6VTNIWFRuRWh0Z0U/edit?usp=sharing
+* English: https://docs.google.com/document/d/16inL5BVcM1aU-_DcFJay_tC6Ni0wPa0nvQEstueG5k4/edit?usp=sharing
 
 *GTFS Validation Guidance*
 * // Source: https://code.google.com/p/googletransitdatafeed 
