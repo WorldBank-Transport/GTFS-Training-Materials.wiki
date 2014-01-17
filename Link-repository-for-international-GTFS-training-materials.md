@@ -21,7 +21,7 @@ This is a staging ground for building a repository of links to unofficial, multi
 * // Referenced open source tool: https://github.com/conveyal/transit-wand
 * English: https://drive.google.com/file/d/0B5Ot4FPs1rW6NDh2OEEzUEVfYTA/edit?usp=sharing
 
-*GTFS On-Line Resources*
+*GTFS Background On-Line Resources*
 * Chinese: https://drive.google.com/file/d/0B5Ot4FPs1rW6LTBWU1JmNnVVX28/edit?usp=sharing
 * English: https://drive.google.com/file/d/0B5Ot4FPs1rW6Z1VQY1JFaC1QSk0/edit?usp=sharing
 
@@ -30,19 +30,40 @@ This is a staging ground for building a repository of links to unofficial, multi
 
 **Open Source Applications that Support GTFS**
 * // Note: Many of these starter-list links are works-in-progress
-* *TransitWand*: Mobile application for collecting GTFS data in the field
+
+* **TransitWand**: Mobile application for collecting GTFS data in the field
 https://github.com/conveyal/transit-wand
-* *GTFS Editor*: Web-based visually-based application for creating / editing a GTFS feed
+
+* **GTFS Editor**: Web-based visually-based application for creating / editing a GTFS feed
 https://github.com/conveyal/gtfs-editor
-* *Open Trip Planner*: Web-based multi-modal trip planning tool
+
+* **Open Trip Planner**: Web-based multi-modal trip planning tool
 https://github.com/openplans/OpenTripPlanner
-* *Open Trip Planner Analyst*: Web-based platform for using GTFS data to analyze transit service data
+
+* **Open Trip Planner Analyst**: Web-based platform for using GTFS data to analyze transit service data
 https://github.com/openplans/opentripplanner-analyst
-* *GTFS RT Admin Tool*: Web-based platform for tracking transit service delays
+
+* **GTFS RT Admin Tool**: Web-based platform for tracking transit service delays
 https://github.com/conveyal/gtfs-rt-admin
-* *Sakay*: Web and SMS platform for trip planning that supports informal transit routes
+
+* **Sakay**: Web and SMS platform for trip planning that supports informal transit routes
 https://github.com/thatsmydoing/sakay-gateway
 https://github.com/ahelpingchip/sakayph
+
+* **SimpleGTFSCreator**: Python script that generates GTFS feeds from GIS files
+https://github.com/PatSunter/SimpleGTFSCreator
+
+**Other Resources**
+
+*GTFS Data Exchange*
+* Crowd-sourced director of official and unofficial GTFS feeds from across the world. 
+* http://www.gtfs-data-exchange.com/
+
+*Headway Blog by Joe Hughes (no longer updated)*
+* http://web.archive.org/web/20121010014725/http://headwayblog.com/wiki/index.php?title=Main_Page
+
+
+
 
 **Contributors**
 * Aaron Antrim, Trillium Solutions; aaron@trilliumtransit.com. Documents worked on: GTFS Examples, GTFS On-Line Resources, GTFS Validation Guidance
