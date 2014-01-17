@@ -56,7 +56,7 @@ https://github.com/PatSunter/SimpleGTFSCreator
 **Other Resources**
 
 *GTFS Data Exchange*
-* Crowd-sourced director of official and unofficial GTFS feeds from across the world. 
+* Crowd-sourced directory of official and unofficial GTFS feeds from across the world. 
 * http://www.gtfs-data-exchange.com/
 
 *Headway Blog by Joe Hughes (no longer updated)*
