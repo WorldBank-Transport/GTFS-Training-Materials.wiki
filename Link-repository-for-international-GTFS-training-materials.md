@@ -59,6 +59,10 @@ https://github.com/PatSunter/SimpleGTFSCreator
 * Crowd-sourced directory of official and unofficial GTFS feeds from across the world. 
 * http://www.gtfs-data-exchange.com/
 
+*Transit Feeds*
+* Worldwide directory of GTFS and GTFS-realtime feeds.  Data is stored in github.
+* http://transitfeeds.com
+
 *Headway Blog by Joe Hughes (no longer updated)*
 * http://web.archive.org/web/20121010014725/http://headwayblog.com/wiki/index.php?title=Main_Page
 
@@ -66,6 +70,6 @@ https://github.com/PatSunter/SimpleGTFSCreator
 
 
 **Contributors**
-* Aaron Antrim, Trillium Solutions; aaron@trilliumtransit.com. Documents worked on: GTFS Examples, GTFS On-Line Resources, GTFS Validation Guidance
+* Aaron Antrim, [Trillium Solutions](http://trilliumtransit.com); aaron@trilliumtransit.com. Documents worked on: GTFS Examples, GTFS On-Line Resources, GTFS Validation Guidance
 * Li Qu, World Bank; lqu@worldbank.org. Documents worked on: Pre-Processing GTFS Data Collected Using TransitWand
 * Holly Krambeck, World Bank; hkrambeck@worldbank.org 
