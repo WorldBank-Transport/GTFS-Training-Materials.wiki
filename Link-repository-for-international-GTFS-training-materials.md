@@ -28,6 +28,9 @@ This is a staging ground for building a repository of links to unofficial, multi
 *GTFS County-Specific Issues*
 * China: https://drive.google.com/file/d/0B5Ot4FPs1rW6S09rMUE3VlpIcTQ/edit?usp=sharing
 
+*GTFS Transit Indicator Calculation SQL Code*
+* SQL code for calculating about 30 indicators from GTFS data, prepared by Azavea: https://drive.google.com/file/d/0B5Ot4FPs1rW6TDV2bWNuRVFZNTA/view?usp=sharing
+
 **Open Source Applications that Support GTFS**
 * // Note: Many of these starter-list links are works-in-progress
 
