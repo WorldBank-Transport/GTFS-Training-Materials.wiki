@@ -34,6 +34,9 @@ This is a staging ground for building a repository of links to unofficial, multi
 **Open Source Applications that Support GTFS**
 * // Note: Many of these starter-list links are works-in-progress
 
+* **Open Transit Indicators**: Web-based, very user-friendly application for generating transit service, accessibility, and performance indicators from GTFS, GTFS-RT, and GIS census data.
+https://github.com/WorldBank-Transport/open-transit-indicators
+
 * **TransitWand**: Mobile application for collecting GTFS data in the field
 https://github.com/conveyal/transit-wand
 
