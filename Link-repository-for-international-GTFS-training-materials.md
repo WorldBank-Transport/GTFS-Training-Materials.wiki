@@ -34,30 +34,35 @@ This is a staging ground for building a repository of links to unofficial, multi
 **Open Source Applications that Support GTFS**
 * // Note: Many of these starter-list links are works-in-progress
 
-* **Open Transit Indicators**: Web-based, very user-friendly application for generating transit service, accessibility, and performance indicators from GTFS, GTFS-RT, and GIS census data.
+* **Open Transit Indicators**: Web-based, very user-friendly application for generating transit service, accessibility, and performance indicators from GTFS, GTFS-RT, and GIS census data.  
 https://github.com/WorldBank-Transport/open-transit-indicators
 
-* **TransitWand**: Mobile application for collecting GTFS data in the field
+* **TransitWand**: Mobile application for collecting GTFS data in the field  
 https://github.com/conveyal/transit-wand
 
-* **GTFS Editor**: Web-based visually-based application for creating / editing a GTFS feed
+* **GTFS Editor**: Web-based visually-based application for creating / editing a GTFS feed  
 https://github.com/conveyal/gtfs-editor
 
-* **Open Trip Planner**: Web-based multi-modal trip planning tool
+* **Open Trip Planner**: Web-based multi-modal trip planning tool  
 https://github.com/openplans/OpenTripPlanner
 
-* **Open Trip Planner Analyst**: Web-based platform for using GTFS data to analyze transit service data
+* **Open Trip Planner Analyst**: Web-based platform for using GTFS data to analyze transit service data  
 https://github.com/openplans/opentripplanner-analyst
 
-* **GTFS RT Admin Tool**: Web-based platform for tracking transit service delays
+* **GTFS RT Admin Tool**: Web-based platform for tracking transit service delays  
 https://github.com/conveyal/gtfs-rt-admin
 
-* **Sakay**: Web and SMS platform for trip planning that supports informal transit routes
-https://github.com/thatsmydoing/sakay-gateway
+* **Sakay**: Web and SMS platform for trip planning that supports informal transit routes  
+https://github.com/thatsmydoing/sakay-gateway  
 https://github.com/ahelpingchip/sakayph
 
-* **SimpleGTFSCreator**: Python script that generates GTFS feeds from GIS files
+* **SimpleGTFSCreator**: Python script that generates GTFS feeds from GIS files  
 https://github.com/PatSunter/SimpleGTFSCreator
+
+* **Inovatica TransitArt**: Three modules for generating interactive web-based schedules
+https://github.com/inovatica/TransitArtTypo3Extension  
+https://github.com/inovatica/TransitArtWordpressPlugin  
+https://github.com/inovatica/TransitArtJoomlaComponent
 
 **Other Resources**
 
