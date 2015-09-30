@@ -62,7 +62,8 @@ https://github.com/PatSunter/SimpleGTFSCreator
 * **Inovatica TransitArt**: Three modules for generating interactive web-based schedules
 https://github.com/inovatica/TransitArtTypo3Extension  
 https://github.com/inovatica/TransitArtWordpressPlugin  
-https://github.com/inovatica/TransitArtJoomlaComponent
+https://github.com/inovatica/TransitArtJoomlaComponent  
+https://github.com/inovatica/TransitArtLiferayPortlet
 
 **Other Resources**
 
