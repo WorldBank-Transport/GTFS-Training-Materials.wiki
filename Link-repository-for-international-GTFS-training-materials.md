@@ -67,9 +67,9 @@ https://github.com/inovatica/TransitArtLiferayPortlet
 
 **Other Resources**
 
-*GTFS Data Exchange*
-* Crowd-sourced directory of official and unofficial GTFS feeds from across the world. 
-* http://www.gtfs-data-exchange.com/
+*Transit Land*
+* Crowd-sourced directory of official and unofficial GTFS feeds from across the world -- very fancy! 
+* https://transit.land/
 
 *Transit Feeds*
 * Worldwide directory of GTFS and GTFS-realtime feeds.  Data is stored in github.
